@@ -31,9 +31,6 @@ public class Fund {
     @Column(name = "scheme_type")
     private String schemeType;
 
-    @Column(name = "fund_type")
-    private String fundType;
-
     @Column(precision = 18, scale = 4)
     private BigDecimal nav;
 
